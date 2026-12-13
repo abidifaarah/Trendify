@@ -1,0 +1,6 @@
+*.msi
+node_modules/
+.env
+*.env
+backend/config/config.env
+*.msi

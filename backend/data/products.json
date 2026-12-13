@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Classic Cotton T-Shirt",
+    "price": 19.99,
+    "description": "A comfortable, classic-fit t-shirt made from 100% organic cotton. Soft, breathable, and perfect for everyday wear.",
+    "ratings": 4.5,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "T-Shirts",
+    "seller": "EcoWear",
+    "stock": 120,
+    "numOfReviews": 250,
+    "reviews": []
+  },
+  {
+    "name": "Slim Fit Denim Jeans",
+    "price": 49.99,
+    "description": "Stylish and durable slim-fit jeans with a classic look. Made from premium stretch denim for all-day comfort.",
+    "ratings": 4.3,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Jeans",
+    "seller": "DenimCo",
+    "stock": 80,
+    "numOfReviews": 150,
+    "reviews": []
+  },
+  {
+    "name": "Leather Biker Jacket",
+    "price": 99.99,
+    "description": "A rugged, stylish leather jacket with a fitted cut, perfect for any season. Features silver-tone zippers and adjustable cuffs.",
+    "ratings": 4.7,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Jackets",
+    "seller": "LeatherHouse",
+    "stock": 45,
+    "numOfReviews": 200,
+    "reviews": []
+  },
+  {
+    "name": "Cozy Knit Sweater",
+    "price": 35.99,
+    "description": "",
+    "ratings": 4.6,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Sweaters",
+    "seller": "WarmWear",
+    "stock": 60,
+    "numOfReviews": 120,
+    "reviews": []
+  },
+  {
+    "name": "Floral Maxi Dress",
+    "price": 54.99,
+    "description": "A beautiful, flowy maxi dress with a floral print, perfect for spring and summer. Lightweight and breathable.",
+    "ratings": 4.8,
+    "image": [
+      {
+        "public_id": "1",
+        "url": "*"
+      }
+    ],
+    "category": "Dresses",
+    "seller": "BloomBoutique",
+    "stock": 40,
+    "numOfReviews": 80,
+    "reviews": []
+  },
+  {
+    "name": "Pleated Midi Skirt",
+    "price": 32.99,
+    "description": "An elegant pleated midi skirt that works for both casual and formal settings. Made from lightweight polyester.",
+    "ratings": 4.4,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Skirts",
+    "seller": "ChicSkirts",
+    "stock": 75,
+    "numOfReviews": 95,
+    "reviews": []
+  },
+  {
+    "name": "Casual Chino Shorts",
+    "price": 25.5,
+    "description": "Lightweight and durable chino shorts, great for warm weather. Features side and back pockets.",
+    "ratings": 4.5,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Shorts",
+    "seller": "SummerGear",
+    "stock": 100,
+    "numOfReviews": 110,
+    "reviews": []
+  },
+  {
+    "name": "Jogger Sweatpants",
+    "price": 29.99,
+    "description": "Soft, fleece-lined jogger sweatpants with an adjustable waistband. Perfect for lounging or workouts.",
+    "ratings": 4.9,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Sweatpants",
+    "seller": "ActiveLounge",
+    "stock": 150,
+    "numOfReviews": 180,
+    "reviews": []
+  },
+  {
+    "name": "Tailored Fit Blazer",
+    "price": 65.0,
+    "description": "A modern, tailored blazer for a professional look. Made from a blend of wool and polyester.",
+    "ratings": 4.6,
+    "image": [
+      {
+        "public_id": "1",
+        "url": ""
+      }
+    ],
+    "category": "Blazers",
+    "seller": "SuitSupply",
+    "stock": 35,
+    "numOfReviews": 90,
+    "reviews": []
+  }
+]
